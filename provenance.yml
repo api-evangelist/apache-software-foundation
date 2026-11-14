@@ -5,6 +5,15 @@ artifacts:
   agentic-access/apache-software-foundation-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  certification/observations-2026-11-10.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   collections/apache-software-foundation-committees-api.opencollection.json:
     method: derived
     evidence: openapi/apache-software-foundation-committees-api
@@ -65,6 +74,9 @@ artifacts:
   collections/apache-software-foundation-whimsy-api.postman_collection.json:
     method: unknown
     evidence: no authorship recorded
+  data-license/apache-software-foundation-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
   examples/apache-software-foundation-committee-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -78,6 +90,9 @@ artifacts:
     method: generated
     evidence: declared in the artifact
   front-door-ai/2026-09-17.yml:
+    method: unknown
+    evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
     method: unknown
     evidence: no authorship recorded
   integrations/_index.yml:
@@ -111,6 +126,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/checks-2026-11-02T082323.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -179,6 +197,9 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   openapi/_original/apache-software-foundation-whimsy-api-openapi.yml:
     method: harvested
     evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
@@ -221,6 +242,9 @@ artifacts:
     evidence: declared in the artifact
   sla/apache-software-foundation-sla.yml:
     method: generated
+    evidence: declared in the artifact
+  terms/apache-software-foundation-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   vocabulary/apache-software-foundation-vocabulary.yaml:
     method: unknown
